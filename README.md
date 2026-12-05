@@ -6,11 +6,11 @@ A RAG-based AI teaching assistant that answers questions from your own video lec
 
 **Answering a question from the course:**
 
-![alt text](<Screenshot 2026-12-05 103816.png>)
+![Answering a course question](demo1.png)
 
 **Rejecting an unrelated question:**
 
-![alt text](<Screenshot 2026-12-05 103514.png>)
+![Rejecting an unrelated question](demo2.png)
 
 ## Tech Stack
 - Python, pandas, scikit-learn, joblib
