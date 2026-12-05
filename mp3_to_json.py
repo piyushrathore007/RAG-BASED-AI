@@ -4,7 +4,7 @@ import os
 
 model = whisper.load_model("large-v2")
 
-os.makedirs("jsons", exist_ok=True)
+os.makedirs("jsons", exist_ok=True) 
 audios = os.listdir("audios")
 
 for audio in audios: 
