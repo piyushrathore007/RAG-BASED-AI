@@ -1,0 +1,10 @@
+.vscode/
+videos/
+audios/
+unused/
+embeddings.joblib
+prompt.txt
+response.txt
+output.txt
+__pycache__/
+jsons/
